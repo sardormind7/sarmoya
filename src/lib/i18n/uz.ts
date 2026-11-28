@@ -1,0 +1,35 @@
+export const copy = {
+  header: {
+    home: "Sarmoya bosh sahifasi",
+    salary: "Oylik 5 000 000",
+    remaining: "Qoldiq",
+    salaryAccessibleLabel: "Oylik 5 000 000 so‘m, qoldiq 2 340 000 so‘m",
+    changeTheme: "Mavzuni o‘zgartirish",
+    profileMenu: "Profil menyusi",
+    settings: "Sozlamalar",
+    settingsDescription: "Profil va oylik maosh sozlamalari keyingi bosqichda qo‘shiladi.",
+    signOut: "Chiqish",
+    close: "Yopish",
+  },
+  phaseOne: {
+    eyebrow: "Shaxsiy moliya, soddaroq",
+    headline: "Oyligingiz qayerga ketayotganini ko‘ring.",
+    description:
+      "Kirim va chiqimlarni bir joyda kuzating. Oy oxirigacha qancha pul qolishini doim aniq biling.",
+    previewLabel: "Oylik qoldiq va operatsiyalar namunasi",
+    previewBalance: "Oydagi qoldiq",
+    recent: "So‘nggi operatsiyalar",
+    month: "Noyabr 2026",
+    items: {
+      rent: "Ijara",
+      today: "Bugun",
+      salary: "Oylik maosh",
+      monthStart: "1-noyabr",
+      coffee: "Qahva",
+      yesterday: "Kecha",
+    },
+    footerOne: "Reja va kundalik xarajatlar bir joyda",
+    footerTwo: "Har doim tushunarli qoldiq",
+    footerThree: "Shaxsiy ma’lumotlar qurilmangizda",
+  },
+} as const;
